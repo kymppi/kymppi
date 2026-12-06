@@ -4,7 +4,6 @@ I'm Midka, here on github known as `kymppi`.
 
 Recently I've been learning a lot more about cybersecurity and specifically about things related to authentication. For example I built my own authentication server [Kuura](https://github.com/kymppi/kuura) with a Secure Remote Password (SRP) implementation. Participated in the ECSC 2025 Qualifiers for Finland's team.
 
-<br>
 Do I use Generative AI for programming? No. I don't think Generative AI should be used for anything at least yet. AI itself has a lot of great use cases, like researching medicine and other scientific things. Programming, writing and artwork are not part of them.
 
 ### Contact
