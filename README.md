@@ -19,8 +19,6 @@ If you have any questions, things you want to share, cute animal photos 👀 or 
 
 - Email: [me@midka.dev]
 
-- Matrix: [@midka:beeper.com]
-
 - Mastodon: [@midka@mementomori.social]
 
 - Bluesky: [@midka.dev]
@@ -34,8 +32,6 @@ If you have any questions, things you want to share, cute animal photos 👀 or 
 > Analytics provided by [Testaustime](https://testaustime.fi) may be very inaccurate.
 
 <br />
-
-[![Midkaa's last.fm](https://lastfm-recently-played.vercel.app/api?user=midkaa)](https://www.last.fm/user/midkaa)
 
 ![](https://komarev.com/ghpvc/?username=kymppi&style=flat-square&color=orange)
 ![](https://hit.yhype.me/github/profile?user_id=48528700)
